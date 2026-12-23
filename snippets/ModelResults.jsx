@@ -84,7 +84,7 @@ export const ModelResults = () => {
           </button>
           <div id="reply-speed-method" hidden={!expanded} style={{ fontSize: 15, lineHeight: 1.55 }}>
             <p className="mt-3 block">We gave Truffle five tasks, each with five prompts. Turning on multi-token prediction increased median generation speed by 88%, from 46.6 to 87.5 tokens per second.</p>
-            <p className="mt-3 block">We ran the same 25 synthetic prompts in both modes using Qwen4-35B-A3B on a single NVIDIA Jetson AGX Orin. Truffle answered one prompt at a time. Inputs ranged from 124 to 258 tokens, and every reply finished within the 1,024-token limit.</p>
+            <p className="mt-3 block">We ran the same 25 synthetic prompts in both modes using Qwen4-35B-A3B on a Truffle powered by the Orin. Truffle answered one prompt at a time. Inputs ranged from 124 to 258 tokens, and every reply finished within the 1,024-token limit.</p>
             <p className="mt-3 block">We timed generation after the first token. The test excluded prompt processing, app actions and answer quality.</p>
           </div>
         </div>
