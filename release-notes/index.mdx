@@ -4,12 +4,70 @@ description: "Weekly Truffle releases!"
 mode: "wide"
 ---
 
+import { ModelResults } from "/snippets/ModelResults.jsx"
+
 <div className="xl:w-[calc(100%+10rem)] xl:max-w-none 2xl:w-[calc(100%+14rem)]">
   <AccordionGroup>
     <Accordion
-      title="November 14, 2026"
+      title="December 23, 2026"
       description="Latest release"
       defaultOpen
+    >
+      <div className="mb-10 overflow-hidden rounded-3xl border border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-950">
+        <div className="grid gap-4 border-b border-zinc-200 px-4 py-6 sm:px-6 sm:py-7 md:grid-cols-[140px_1fr] md:gap-6 md:px-7 md:py-8 dark:border-zinc-800">
+          <div className="font-mono text-xs uppercase tracking-[0.22em] text-zinc-500 dark:text-zinc-400">
+            Truffle
+          </div>
+          <div className="min-w-0">
+            <h3 className="m-0 text-balance text-2xl font-medium tracking-tight text-zinc-950 sm:text-3xl dark:text-zinc-50">
+              A faster model for your Truffle
+            </h3>
+            <p className="mt-5 mb-0 text-base leading-7 text-zinc-700 sm:text-lg sm:leading-8 dark:text-zinc-300">
+              We tuned Qwen4 to follow your instructions more closely and see tasks through. If one approach fails, your Truffle tries another.
+            </p>
+            <ModelResults />
+          </div>
+        </div>
+
+        <div className="grid gap-4 px-4 py-6 sm:px-6 sm:py-7 md:grid-cols-[140px_1fr] md:gap-6 md:px-7 md:py-8">
+          <div className="font-mono text-xs uppercase tracking-[0.22em] text-zinc-500 dark:text-zinc-400">
+            Apps
+          </div>
+          <div className="min-w-0">
+            <h3 className="m-0 text-balance text-2xl font-medium tracking-tight text-zinc-950 sm:text-3xl dark:text-zinc-50">
+              The Apple suite, Obsidian, and Monid
+            </h3>
+            <video
+              controls
+              playsInline
+              preload="metadata"
+              aria-label="Truffle apps demo"
+              poster="/images/truffle/truffle-dec23-poster.jpg"
+              className="mt-5 w-full rounded-2xl border border-zinc-200 bg-black object-cover sm:rounded-3xl dark:border-zinc-800"
+            >
+              <source
+                src="/images/truffle/truffle-dec23.mp4"
+                type="video/mp4"
+              />
+              Your browser does not support inline video playback.
+            </video>
+            <ul className="mt-5 space-y-2 text-base leading-7 text-zinc-700 sm:text-lg sm:leading-8 dark:text-zinc-300">
+              <li><strong>The Apple suite on your Mac.</strong> Connect iMessage, Apple Notes, Apple Reminders, and Voice Memos. Try asking your Truffle, “Summarize my last voice memo in Apple Notes and remind me to send it to Sam tomorrow.”</li>
+              <li><strong>iCloud Mail, Contacts, and Calendar.</strong> Connect iCloud Mail to give your Truffle access to your email and contacts. Add iCloud Calendar separately to find time and schedule events. You’ll need an app-specific password from Apple.</li>
+              <li><strong>Obsidian.</strong> Pick a vault and your Truffle can find, create, and update notes. No plugin needed.</li>
+              <li><strong>Monid.</strong> Search YouTube transcripts, find people on LinkedIn, and look up public posts on TikTok, Instagram, and Reddit.</li>
+            </ul>
+            <p className="mt-4 mb-0 text-base leading-7 text-zinc-700 sm:text-lg sm:leading-8 dark:text-zinc-300">
+              To get started, update Symphony and head to <strong>Settings → Apps</strong>. The Apple apps on your Mac require macOS 14 or later.
+            </p>
+          </div>
+        </div>
+      </div>
+    </Accordion>
+
+    <Accordion
+      title="November 14, 2026"
+      description="Previous release"
     >
       <div className="mb-10 overflow-hidden rounded-3xl border border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-950">
         <div className="grid gap-4 px-4 py-6 sm:px-6 sm:py-7 md:grid-cols-[140px_1fr] md:gap-6 md:px-7 md:py-8">
