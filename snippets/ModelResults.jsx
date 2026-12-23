@@ -11,18 +11,19 @@ export const ModelResults = () => {
   }, [])
   const views = [
     {
+      name: "Reply speed",
+      showMethod: true,
+      animation: "/images/truffle/model-speed.gif",
+      still: "/images/truffle/model-speed.png",
+      caption: "With multi-token prediction (MTP), median output speed on NVIDIA Orin rose from 46.6 to 87.5 tokens per second.",
+      description: "Median output tokens per second on NVIDIA Jetson AGX Orin, standard versus multi-token prediction. Data extraction, 46.7 versus 92.0. Tool planning, 46.6 versus 91.0. Writing code, 46.6 versus 87.5. Scheduling, 46.4 versus 83.2. Drafting emails, 46.7 versus 74.3. Median generation speed rose 88% across five tasks with five prompts each. Data extraction reached 1.97× the standard rate.",
+    },
+    {
       name: "Task success",
       animation: "/images/truffle/model-tasks.gif",
       still: "/images/truffle/model-tasks.png",
       description: "Task success rose from 71.9% for base Qwen4-35B to 81.3% for Truffle Qwen4-35B.",
       caption: "We ran 57 AppWorld tasks three times each. Truffle succeeded on 139 of 171 attempts, up from 123 for base Qwen4-35B.",
-    },
-    {
-      name: "Reply speed",
-      animation: "/images/truffle/model-speed.gif",
-      still: "/images/truffle/model-speed.png",
-      caption: "With multi-token prediction (MTP), median output speed on NVIDIA Orin rose from 46.6 to 87.5 tokens per second.",
-      description: "Median output tokens per second on NVIDIA Jetson AGX Orin, standard versus multi-token prediction. Data extraction, 46.7 versus 92.0. Tool planning, 46.6 versus 91.0. Writing code, 46.6 versus 87.5. Scheduling, 46.4 versus 83.2. Drafting emails, 46.7 versus 74.3. Median generation speed rose 88% across five tasks with five prompts each. Data extraction reached 1.97× the standard rate.",
     },
   ]
   const view = views[selected]
@@ -63,7 +64,7 @@ export const ModelResults = () => {
           {view.caption}
         </figcaption>
       </figure>
-      {selected === 1 && (
+      {view.showMethod && (
         <div className="mt-2 px-4 text-zinc-600 sm:px-0 dark:text-zinc-400">
           <button
             type="button"
